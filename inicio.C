@@ -13,23 +13,3 @@ int main() {
     return 0;
 
 }
-
-//-----------------------------------------------------
-
-
-#include <stdio.h>
-#include <string.h>
-
-int main() {
-    char name[] = "Gabriel";
-    char senha[] = "Homem123";
-    char senhaCorreta[] = "Gay13";
-
-    if (strcmp(senha, senhaCorreta) == 0){
-        printf("olá %s, sua senha está correta. Bem-vindo!\n", name);
-    } else {
-        printf("olá %s, sua senha está incorreta. Tente novamente.\n", name);
-    }
-    
-    return 0;
-}
